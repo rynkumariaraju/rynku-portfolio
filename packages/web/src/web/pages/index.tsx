@@ -34,13 +34,63 @@ const skillGroups = [
 
 const projects = [
   {
+    title: "Alcohol Consumption Analysis Using Machine Learning",
+    summary:
+      "MSc dissertation. Prepared a public dataset, ran exploratory analysis, and compared deep neural networks, gradient boosting, random forests and decision trees. Gradient boosting performed best for predicting heavier consumption.",
+    tags: ["Python", "Jupyter", "Machine Learning", "Data Analysis"],
+    link: "https://github.com/rynkumariaraju/dissertationproject",
+  },
+  {
     title: "Selenium Test Automation Practice Project",
     summary:
       "Browser test suite in Java using Selenium 4, TestNG and Maven. Covers login and cart flows on a practice e-commerce site. 9 tests, all passing.",
     tags: ["Java", "Selenium 4", "TestNG", "Maven"],
     link: "https://github.com/rynkumariaraju/selenium-practice-java",
   },
+  {
+    title: "AI Resume Analyzer",
+    summary:
+      "Ruby on Rails app. Upload a PDF resume, extract its text with pdf-reader, and request AI-generated feedback through the OpenAI API.",
+    tags: ["Ruby on Rails", "OpenAI API", "PDF parsing"],
+    link: "https://github.com/rynkumariaraju/ai-resume-analyzer",
+  },
+  {
+    title: "Message Me: Real-Time Chat",
+    summary:
+      "Ruby on Rails chat app with a chatroom, login and logout, message submission, and Action Cable WebSocket endpoint for real-time messages.",
+    tags: ["Ruby on Rails", "Action Cable", "WebSockets"],
+    link: "https://github.com/rynkumariaraju/message-me",
+  },
+  {
+    title: "Project Management Application",
+    summary:
+      "Ruby on Rails app with project and user resources, login and sessions, nested comments on projects, and project status changes.",
+    tags: ["Ruby on Rails", "REST routes", "Authentication"],
+    link: "https://github.com/rynkumariaraju/project_conversation_history",
+  },
+  {
+    title: "Alpha Blog",
+    summary:
+      "Ruby on Rails 7.1 blog with article and category resources, user registration, and session login. Built with Active Record, Bootstrap 5 and Hotwire.",
+    tags: ["Ruby on Rails 7", "Active Record", "Hotwire"],
+    link: "https://github.com/rynkumariaraju/alphablogapp",
+  },
+  {
+    title: "Depot Store Application",
+    summary:
+      "Rails learning project modelling an online store: products, shopping carts and line items, with the catalogue as the home page.",
+    tags: ["Ruby on Rails 5", "Active Record", "SQLite"],
+    link: "https://github.com/rynkumariaraju/scaffolding_depot_app",
+  },
+  {
+    title: "University Course Enrollment Application",
+    summary:
+      "Rails learning project for course listings, student resources, login and a student course-enrolment action.",
+    tags: ["Ruby on Rails", "Routing", "Authentication"],
+    link: "https://github.com/rynkumariaraju/univ_app",
+  },
 ];
+
 
 const experience = [
   {
